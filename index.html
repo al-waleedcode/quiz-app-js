@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار المبرمج الصغير | وليد زيح</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Vazirmatn', sans-serif; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-indigo-600 to-purple-700 min-h-screen flex items-center justify-center p-4">
+
+    <div class="glass max-w-2xl w-full p-8 rounded-3xl shadow-2xl overflow-hidden relative">
+        <div id="quiz-header" class="text-center mb-8">
+            <h1 class="text-3xl font-bold text-slate-800 mb-2">تحدي البرمجة 🧠</h1>
+            <p class="text-slate-500">اختبر معلوماتك في عالم الويب</p>
+        </div>
+
+        <div id="quiz-body">
+            <h2 id="question" class="text-xl font-bold text-slate-800 mb-6 leading-relaxed">جاري تحميل السؤال...</h2>
+            <div id="options" class="grid gap-4">
+                </div>
+        </div>
+
+        <div id="result-screen" class="hidden text-center">
+            <h2 class="text-4xl font-extrabold text-indigo-600 mb-4">انتهى الاختبار!</h2>
+            <p id="score" class="text-2xl text-slate-700 mb-8 font-bold"></p>
+            <button onclick="location.reload()" class="bg-indigo-600 hover:bg-indigo-700 text-white px-10 py-3 rounded-full font-bold transition-all shadow-lg">إعادة المحاولة</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
